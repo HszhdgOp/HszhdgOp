@@ -8,7 +8,7 @@
 
 <br/><br/>
 
-## THE MINDS BEHIND
+## Building Together
 
 <table>
   <tr>

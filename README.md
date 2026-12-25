@@ -4,15 +4,30 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3500&pause=1000&color=A5B4FC&center=true&vCenter=true&width=550&lines=Engineering+Ideas+Into+Reality;Exploring+The+Unknown;Software+%C2%B7+AI+%C2%B7+Automation;Built+Through+Curiosity" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3500&pause=1000&color=A5B4FC&center=true&vCenter=true&width=550&lines=Engineering+Ideas+Into+Reality;Exploring+The+Unknown;Software+%C2%B7+AI+%C2%B7+Automation;Built+Through+Curiosity"/>
 
 <br/><br/>
 
-### BUILDING TOGETHER
+## THE MINDS BEHIND
 
-<a href="https://github.com/HszhdgOp"><strong>HszhdgOp</strong></a>
-&nbsp; × &nbsp;
-<a href="https://github.com/sakalakabhum"><strong>Sakalakabhum</strong></a>
+<table>
+  <tr>
+    <td align="center" width="220">
+      <a href="https://github.com/HszhdgOp">
+        <img src="https://images.weserv.nl/?url=github.com/HszhdgOp.png&w=240&h=240&fit=cover&mask=circle" width="120" height="120" alt="HszhdgOp"/>
+      </a>
+      <br/><br/>
+      <a href="https://github.com/HszhdgOp"><strong>HszhdgOp</strong></a>
+    </td>
+    <td align="center" width="220">
+      <a href="https://github.com/sakalakabhum">
+        <img src="https://images.weserv.nl/?url=github.com/sakalakabhum.png&w=240&h=240&fit=cover&mask=circle" width="120" height="120" alt="Sakalakabhum"/>
+      </a>
+      <br/><br/>
+      <a href="https://github.com/sakalakabhum"><strong>Sakalakabhum</strong></a>
+    </td>
+  </tr>
+</table>
 
 <sub>Development Partners · Independent Builders</sub>
 
@@ -46,7 +61,7 @@ My approach combines independent development, technical research, and AI-assiste
 
 ## ◈ TECHNOLOGY STACK
 
-### `01` — Programming Languages
+### 01 — Programming Languages
 
 <div align="center">
 
@@ -54,7 +69,7 @@ My approach combines independent development, technical research, and AI-assiste
 
 </div>
 
-### `02` — Frameworks & Development
+### 02 — Frameworks & Development
 
 <div align="center">
 
@@ -62,7 +77,7 @@ My approach combines independent development, technical research, and AI-assiste
 
 </div>
 
-### `03` — Artificial Intelligence
+### 03 — Artificial Intelligence
 
 <div align="center">
 
@@ -75,7 +90,7 @@ My approach combines independent development, technical research, and AI-assiste
 
 </div>
 
-### `04` — Automation & Integration
+### 04 — Automation & Integration
 
 <div align="center">
 
@@ -87,7 +102,7 @@ My approach combines independent development, technical research, and AI-assiste
 
 </div>
 
-### `05` — Development Environment
+### 05 — Development Environment
 
 <div align="center">
 
@@ -95,7 +110,7 @@ My approach combines independent development, technical research, and AI-assiste
 
 </div>
 
-### `06` — AI-Powered Development
+### 06 — AI-Powered Development
 
 <div align="center">
 
@@ -110,40 +125,31 @@ My approach combines independent development, technical research, and AI-assiste
 
 ## ◈ WHAT WE BUILD
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-### ◉ Intelligent Systems
+### ◉ INTELLIGENT SYSTEMS
 
 AI agents, intelligent applications, voice interfaces, and autonomous workflows.
 
-</td>
-<td width="50%" valign="top">
+<br/>
 
-### ◈ Software Engineering
+### ◈ SOFTWARE ENGINEERING
 
 Application architecture, developer tools, system design, and problem-solving.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<br/>
 
-### ◎ Automation
+### ◎ AUTOMATION
 
 Browser automation, API integrations, workflow orchestration, and system connectivity.
 
-</td>
-<td width="50%" valign="top">
+<br/>
 
-### ◇ Creative Technology
+### ◇ CREATIVE TECHNOLOGY
 
 Experimental applications, interactive experiences, and unconventional implementations.
 
-</td>
-</tr>
-</table>
+</div>
 
 ---
 
@@ -153,15 +159,9 @@ Experimental applications, interactive experiences, and unconventional implement
 
 ### Two developers. Shared curiosity. Ideas turned into reality.
 
-<a href="https://github.com/HszhdgOp">
-<img src="https://img.shields.io/badge/HSZHDGOP-312E81?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
+<a href="https://github.com/HszhdgOp"><img src="https://img.shields.io/badge/HSZHDGOP-312E81?style=for-the-badge&logo=github&logoColor=white" alt="HszhdgOp"/></a>
 &nbsp; × &nbsp;
-
-<a href="https://github.com/sakalakabhum">
-<img src="https://img.shields.io/badge/SAKALAKABHUM-155E75?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<a href="https://github.com/sakalakabhum"><img src="https://img.shields.io/badge/SAKALAKABHUM-155E75?style=for-the-badge&logo=github&logoColor=white" alt="Sakalakabhum"/></a>
 
 <br/><br/>
 
@@ -175,8 +175,6 @@ Experimental applications, interactive experiences, and unconventional implement
 
 ## ◈ ENGINEERING PRINCIPLES
 
-<div align="center">
-
 | PRINCIPLE | APPROACH |
 |:---|:---|
 | Curiosity | Question existing possibilities. |
@@ -184,18 +182,6 @@ Experimental applications, interactive experiences, and unconventional implement
 | Engineering | Build reliable, functional systems. |
 | Iteration | Test, improve, and refine. |
 | Innovation | Turn unconventional ideas into reality. |
-
-</div>
-
----
-
-## ◈ DEVELOPMENT ACTIVITY
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=HszhdgOp&bg_color=09090B&color=C4B5FD&line=818CF8&point=67E8F9&area=true&area_color=312E81&hide_border=true&custom_title=THE%20BUILDING%20PROCESS" width="100%"/>
-
-</div>
 
 ---
 

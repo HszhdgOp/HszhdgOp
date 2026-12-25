@@ -14,14 +14,14 @@
   <tr>
     <td align="center" width="220">
       <a href="https://github.com/HszhdgOp">
-        <img src="https://images.weserv.nl/?url=github.com/HszhdgOp.png&w=240&h=240&fit=cover&mask=circle" width="120" height="120" alt="HszhdgOp"/>
+        <img src="https://images.weserv.nl/?url=github.com/HszhdgOp.png&w=240&h=240&fit=cover&mask=circle&v=3" width="120" height="120" alt="HszhdgOp"/>
       </a>
       <br/><br/>
       <a href="https://github.com/HszhdgOp"><strong>HszhdgOp</strong></a>
     </td>
     <td align="center" width="220">
       <a href="https://github.com/sakalakabhum">
-        <img src="https://images.weserv.nl/?url=github.com/sakalakabhum.png&w=240&h=240&fit=cover&mask=circle" width="120" height="120" alt="Sakalakabhum"/>
+        <img src="https://images.weserv.nl/?url=github.com/sakalakabhum.png&w=240&h=240&fit=cover&mask=circle&v=3" width="120" height="120" alt="Sakalakabhum"/>
       </a>
       <br/><br/>
       <a href="https://github.com/sakalakabhum"><strong>Sakalakabhum</strong></a>
